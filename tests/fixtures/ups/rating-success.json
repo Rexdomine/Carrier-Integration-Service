@@ -1,0 +1,40 @@
+{
+  "RateResponse": {
+    "Response": {
+      "ResponseStatus": {
+        "Code": "1",
+        "Description": "Success"
+      }
+    },
+    "RatedShipment": [
+      {
+        "Service": {
+          "Code": "03",
+          "Description": "Ground"
+        },
+        "RatedShipmentTotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "18.50"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "3",
+          "DeliveryByTime": "16:30:00"
+        }
+      },
+      {
+        "Service": {
+          "Code": "02",
+          "Description": "2nd Day Air"
+        },
+        "RatedShipmentTotalCharges": {
+          "CurrencyCode": "USD",
+          "MonetaryValue": "29.10"
+        },
+        "GuaranteedDelivery": {
+          "BusinessDaysInTransit": "2",
+          "DeliveryByTime": "10:30:00"
+        }
+      }
+    ]
+  }
+}

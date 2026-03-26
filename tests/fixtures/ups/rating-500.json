@@ -1,0 +1,10 @@
+{
+  "response": {
+    "errors": [
+      {
+        "code": "250003",
+        "message": "An internal application error has occurred. Please try again later."
+      }
+    ]
+  }
+}
